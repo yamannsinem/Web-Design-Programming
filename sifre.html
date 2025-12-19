@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Şifreyi Güncelle - SKYnex</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;}
+  body { height:100vh; display:flex; justify-content:center; align-items:center;
+    background:url('ss.webp') center/cover no-repeat; position:relative; }
+
+  body::before {
+    content:""; position:absolute; top:0; left:0; width:100%; height:100%;
+    backdrop-filter: blur(8px) brightness(0.7); z-index:0;
+  }
+
+  .form-container {
+    position:relative; z-index:2;
+    background: rgba(255,255,255,0.1);
+    border-radius:15px; padding:2rem;
+    width:350px; text-align:center;
+    box-shadow:0 8px 25px rgba(0,0,0,0.5);
+    border:1px solid rgba(255,255,255,0.3);
+    backdrop-filter: blur(10px);
+    animation:fadeIn 1s ease;
+  }
+
+  .form-container h1 { color:#fff; margin-bottom:1.5rem; }
+  .form-container input {
+    width:100%; padding:12px; margin-bottom:1rem;
+    border-radius:8px; border:none; outline:none;
+    font-size:1rem; background:rgba(255,255,255,0.2); color:#fff;
+  }
+  .form-container input::placeholder { color:#ddd; }
+
+  .form-container button {
+    width:100%; padding:12px; background:#4a9eff; border:none; border-radius:8px;
+    color:#fff; font-weight:bold; font-size:1rem; cursor:pointer; transition:0.3s;
+  }
+  .form-container button:hover { background:#1e6fd9; transform:translateY(-3px); }
+
+  .form-container a { color:#4a9eff; text-decoration:none; display:block; margin-top:1rem; }
+  .form-container a:hover { text-decoration:underline; }
+
+  /* Ana Sayfaya Dön Butonu */
+  .home-btn {
+    margin-top:1rem; background:#ff7f50; border:none; border-radius:8px;
+    padding:12px; color:#fff; font-weight:bold; cursor:pointer; text-decoration:none;
+    display:inline-block; width:100%; transition:0.3s;
+  }
+  .home-btn:hover { background:#ff5722; transform:translateY(-3px); }
+
+  @keyframes fadeIn { from {opacity:0; transform:translateY(-20px);} to {opacity:1; transform:translateY(0);} }
+</style>
+</head>
+<body>
+
+<div class="form-container">
+  <h1>Şifreni Güncelle</h1>
+  <form onsubmit="event.preventDefault(); window.location.href='giris.html';">
+    <input type="password" placeholder="Yeni Şifre" required>
+    <input type="password" placeholder="Yeni Şifreyi Tekrar Gir" required>
+    <button type="submit">Şifreyi Güncelle</button>
+  </form>
+  <!-- Ana Sayfaya Dön Butonu -->
+  <a href="index.html" class="home-btn">Ana Sayfaya Dön</a>
+</div>
+
+</body>
+</html>

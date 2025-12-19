@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Web Sitesi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">🚀 SKYnex</div>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul id="menu">
+                <li><a href="#anasayfa" onclick="closeMenu()">Ana Sayfa</a></li>
+                <li class="has-submenu">
+                    <a href="#hakkimizda" onclick="toggleSubmenu(event, 0)">Hakkımızda</a>
+                    <ul class="submenu">
+                        <li><a href="misyon.html" onclick="closeMenu()">Misyonumuz</a></li>
+                        <li><a href="vizyon.html" onclick="closeMenu()">Vizyonumuz</a></li>
+                        <li><a href="ekibimiz.html" onclick="closeMenu()">Ekibimiz</a></li>
+                    </ul>
+                </li>
+
+                <li class="has-submenu">
+                    <a href="#ozellikler" onclick="toggleSubmenu(event, 1)">Özellikler</a>
+                    <ul class="submenu">
+                        <li><a href="#responsive" onclick="closeMenu()">Teknik ve Fiziksel Olarak</a></li>
+                        <li><a href="#hizli" onclick="closeMenu()">CloudIQ (Weather AI)</a></li>
+                        <li><a href="#modern" onclick="closeMenu()">Kişisel Değerlendirme</a></li>
+                    </ul>
+                </li>
+                <li><a href="#iletisim" onclick="closeMenu()">İletişim</a></li>
+                <div class="auth-buttons">
+                    <a href="giris.html" class="btn">Giriş Yap</a>
+                    <a href="kayit.html" class="btn">Kayıt ol!</a>
+                </div>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="anasayfa">
+        <img src="nasa.jpg" alt="Hero görseli" class="hero-img">
+        <h1>Hoş geldin! Sana Nasıl Yardımcı Olabilirim ?</h1>
+        <p>Her Gününe Daha Bilinçli Başlaman İçin Buradayız!</p>
+        <a href="#ozellikler" class="btn">Keşfet</a>
+    </section>
+
+    <!-- Section Divider -->
+    <div class="section-divider"></div>
+
+    <!-- Hakkımızda -->
+    <section class="about" id="hakkimizda">
+        <div class="container">
+            <h2>Hakkımızda:</h2>
+            <h3>SkyNex Nedir ? 🌤️</h3>
+            <p>Skynex, atmosfer verilerini yapay zekâ ile işleyerek bulunduğun konum için en güncel hava durumunu sunar. Hava her an değişiyor; biz bu değişimi senin için daha anlaşılır kılmayı hedefliyoruz.</p>
+            <p>Skynex, gökyüzünü yalnızca sayılarla değil, doğanın kendi diliyle de okur. Yapay zekâ atmosfer verilerini işlerken, kuşların kanat çırpışlarını, ağaçların uyanışını ve toprağın nefesini de dikkate alır. Çünkü hava yalnızca ölçülen bir değer değil; yaşayan bir döngüdür.</p>
+            <p>Yağmurun yaklaştığını bulutlardan, rüzgârın yönünü otların eğilişinden öğreniyoruz. Doğanın işaretlerini doğayla çözerek geleceği biraz daha erken hissetmek mümkün. Bizim işimiz, bu sessiz dili senin için anlaşılır kılmak.</p>
+            <p>Gökyüzünü keşfetmeye hazır ol; Skynex, bilimin gücüyle ve doğanın ışığında her zaman yanında.🌱</p>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Özellikler -->
+<section class="features" id="ozellikler">
+    <div class="container">
+        <h2>Özelliklerimiz :</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>📱 Teknik ve Fiziksel Olarak</h3>
+                <p>
+                    Web sitemiz tüm cihazlarda gereken formatlarda görünür. Mobil, tablet ve
+                    masaüstü uyumlu tasarıma sahiptir. Her an, her dakika erişim sağlayabilirsiniz.
+                    Havanın nasıl olacağını bilmek için cihazınızın türü önemli değil.
+                </p>
+            </div>
+            <div class="card">
+                <h3>CloudIQ</h3>
+                <p>
+                    CloudIQ ile hava durumunu önceden gör! Yapay zekâ destekli tahminler,
+                    gününü kusursuz planlamanı sağlasın. Bulutların ötesinden gelen güvenilir bilgi artık parmaklarının ucunda. 🌤️
+                </p>
+            </div>
+            <div class="card">
+                <h3>🎨 Kişisel Değerlendirme</h3>
+                <p>
+                    Hepimiz farklıyız ve hava durumu deneyimimiz de öyle olmalı. Kişiselleştirilmiş hava durumu raporlarıyla,
+                    gününü en iyi şekilde planla. İster spor yap, ister dışarıda vakit geçir, ister sadece rahatla - Skynex senin için burada.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <div class="section-divider"></div>
+
+    <!-- İletişim -->
+    <section class="contact" id="iletisim">
+        <div class="container">
+            <h2>Bize Ulaşın</h2>
+            <p>Geri bildirimleriniz için bizimle iletişime geçin.</p>
+            <a href="mailto:info@modernsite.com" class="btn">İletişim</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 SKYnex. Tüm hakları saklıdır.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
